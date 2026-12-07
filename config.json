@@ -1,0 +1,17 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "SamKirkland/FTP-Deploy-Action",
+    "synced_tag": "v4.4.0",
+    "synced_commit": "110f9186c050f71550953127052e77650219c287",
+    "archived": false
+  },
+  "build": {
+    "package_manager": "npm@11.19.1",
+    "node_version": "24",
+    "script": "build"
+  }
+}
